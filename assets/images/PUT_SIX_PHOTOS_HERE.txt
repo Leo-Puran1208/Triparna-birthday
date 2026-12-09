@@ -1,0 +1,1 @@
+Copy the six image files listed in README.txt into this folder.
